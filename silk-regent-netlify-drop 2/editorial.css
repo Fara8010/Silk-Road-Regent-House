@@ -1,0 +1,23 @@
+/* A quieter, editorial treatment for the year-round collections. */
+.hero{min-height:720px}
+.hero-content{max-width:850px}
+.hero-intro{max-width:620px}
+.collection{padding-top:100px;padding-bottom:110px}
+.section-heading{gap:48px}
+.package-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.package-card{display:flex;flex-direction:column;background:#fff;min-width:0}
+.package-body{display:flex;flex:1;flex-direction:column;padding:30px}
+.package-body h3{font-size:clamp(27px,2.2vw,35px);line-height:1.12}
+.package-line{min-height:0;font-size:14px;line-height:1.75}
+.package-photo{height:275px;filter:saturate(.82)}
+.package-photo.venue-selfridges{background-image:url('assets/venues/selfridges-full.jpg');background-position:center}
+.package-price{font-size:21px;margin-top:auto;padding-top:14px}
+.package-actions{margin-top:auto}
+.group-badge{letter-spacing:.04em}
+.venue-teaser{padding:95px 6vw 105px;background:#f4f1e9}
+.teaser-heading{max-width:1300px;margin:0 auto 32px}
+.teaser-grid{max-width:1300px;margin:0 auto}
+.teaser-grid img{filter:saturate(.83)}
+.teaser-grid figcaption{background:linear-gradient(transparent,rgba(11,32,27,.72))}
+@media(max-width:1050px){.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.hero{min-height:700px}.collection{padding:78px 20px}.package-grid{grid-template-columns:1fr}.package-photo{height:270px}.venue-teaser{padding:75px 20px}.teaser-grid{gap:10px}}
